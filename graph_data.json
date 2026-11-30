@@ -1,6 +1,22 @@
 {
     "nodes": [
         {
+            "id": "RFC 10083",
+            "title": "A YANG Data Model for Automatic Multicast Tunneling (AMT)",
+            "date": "2026-11-29 22:01:09",
+            "status": "Proposed Standard",
+            "color": "#ffbb78",
+            "size": 20
+        },
+        {
+            "id": "RFC 10064",
+            "title": "A YANG Data Model for the RFC 9543 Network Slice Service",
+            "date": "2026-11-29 20:42:52",
+            "status": "Proposed Standard",
+            "color": "#ffbb78",
+            "size": 20
+        },
+        {
             "id": "RFC 10090",
             "title": "BGP Usage for Software-Defined WAN (SD-WAN) Overlay Networks",
             "date": "2026-11-23 23:54:48",
