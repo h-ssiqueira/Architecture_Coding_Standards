@@ -1,6 +1,46 @@
 {
     "nodes": [
         {
+            "id": "RFC 10102",
+            "title": "Guidance to Avoid Carrying Resource Public Key Infrastructure (RPKI) Validation States in BGP Path Attributes",
+            "date": "2026-11-30 23:56:49",
+            "status": "Best Current Practice",
+            "color": "#1f77b4",
+            "size": 20
+        },
+        {
+            "id": "RFC 10076",
+            "title": "Prioritizing Known-Local IPv6 ULAs Through Address Selection Policy",
+            "date": "2026-11-30 23:17:01",
+            "status": "Proposed Standard",
+            "color": "#ffbb78",
+            "size": 20
+        },
+        {
+            "id": "RFC 10086",
+            "title": "Adaptive Subscription to YANG Notifications",
+            "date": "2026-11-30 22:28:12",
+            "status": "Experimental",
+            "color": "#9467bd",
+            "size": 20
+        },
+        {
+            "id": "RFC 10068",
+            "title": "Path Computation Element Communication Protocol (PCEP) extensions for Circuit Style Policies",
+            "date": "2026-11-30 21:25:47",
+            "status": "Proposed Standard",
+            "color": "#ffbb78",
+            "size": 20
+        },
+        {
+            "id": "RFC 10084",
+            "title": "Quality of Outcome (QoO)",
+            "date": "2026-11-30 20:43:13",
+            "status": "Informational",
+            "color": "#2ca02c",
+            "size": 20
+        },
+        {
             "id": "RFC 10083",
             "title": "A YANG Data Model for Automatic Multicast Tunneling (AMT)",
             "date": "2026-11-29 22:01:09",
