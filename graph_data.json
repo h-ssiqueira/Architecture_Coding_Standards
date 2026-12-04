@@ -1,6 +1,22 @@
 {
     "nodes": [
         {
+            "id": "RFC 10099",
+            "title": "YANG Metadata Annotation for the Immutable Flag",
+            "date": "2026-12-04 00:23:13",
+            "status": "Proposed Standard",
+            "color": "#ffbb78",
+            "size": 20
+        },
+        {
+            "id": "RFC 10088",
+            "title": "Communicating Proxy Configurations in Provisioning Domains",
+            "date": "2026-12-02 21:10:54",
+            "status": "Proposed Standard",
+            "color": "#ffbb78",
+            "size": 20
+        },
+        {
             "id": "RFC 10102",
             "title": "Guidance to Avoid Carrying Resource Public Key Infrastructure (RPKI) Validation States in BGP Path Attributes",
             "date": "2026-11-30 23:56:49",
