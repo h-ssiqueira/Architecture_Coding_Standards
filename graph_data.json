@@ -1,6 +1,14 @@
 {
     "nodes": [
         {
+            "id": "RFC 10096",
+            "title": "A YANG Data Model for the Virtual Router Redundancy Protocol (VRRP)",
+            "date": "2026-12-10 03:05:56",
+            "status": "Proposed Standard",
+            "color": "#ffbb78",
+            "size": 20
+        },
+        {
             "id": "RFC 10099",
             "title": "YANG Metadata Annotation for the Immutable Flag",
             "date": "2026-12-04 00:23:13",
